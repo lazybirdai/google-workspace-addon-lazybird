@@ -6,7 +6,7 @@ Lazybird: AI Voice Text to Speech & Read Aloud
 
 ## Short description
 
-Read Google Docs™, Google Slides™ and Google Sheets™ aloud in natural AI voices, and save the audio as MP3. Realistic voices in 80 languages, plus voices you clone or design. Free plan, no card needed.
+Read Google Docs™, Google Slides™ and Google Sheets™ aloud in natural AI voices, and save it as MP3. Realistic voices in 80 languages, plus voices you clone or design. Free plan, no card needed.
 
 ## Detailed description
 
