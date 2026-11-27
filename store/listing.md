@@ -64,7 +64,7 @@ GETTING STARTED
 
 PLANS
 
-The free plan includes 10,000 characters a month, with no card needed. Each character read uses one credit. If you need more, paid plans are available at lazybird.app/pricing.
+The free plan includes 3,000 characters to start, with no card needed. Each character read uses one credit. If you need more, paid plans are available at lazybird.app/pricing.
 
 PRIVACY
 

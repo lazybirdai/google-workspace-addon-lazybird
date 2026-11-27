@@ -27,7 +27,7 @@ Read your documents, slides and spreadsheets aloud with natural AI voices, and s
 ## Account and payments
 
 - **A Lazybird account is required.** The add-on turns text into speech on Lazybird's servers.
-- **The free plan includes 10,000 characters a month**, no card needed. Each character read uses one credit.
+- **The free plan includes 3,000 characters to start**, no card needed. Each character read uses one credit.
 - **Paid plans are optional.** If you need more characters, see [lazybird.app/pricing](https://lazybird.app/pricing).
 
 ## Permissions and privacy
